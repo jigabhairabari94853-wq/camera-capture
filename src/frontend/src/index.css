@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Light page background: #F6FAFF → oklch(0.974 0.012 245) */
+    --background: 0.974 0.012 245;
+    --foreground: 0.2 0.02 250;
+
+    /* White cards */
+    --card: 1 0 0;
+    --card-foreground: 0.2 0.02 250;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.2 0.02 250;
+
+    /* Primary: warm orange #FF8A3D → oklch(0.71 0.18 46) */
+    --primary: 0.71 0.18 46;
+    --primary-foreground: 1 0 0;
+
+    /* Secondary: blue #5B8FF5 → oklch(0.64 0.17 265) */
+    --secondary: 0.64 0.17 265;
+    --secondary-foreground: 1 0 0;
+
+    /* Dark slate hero: #2F3742 → oklch(0.29 0.02 250) */
+    --slate-hero: 0.29 0.02 250;
+
+    --muted: 0.94 0.01 245;
+    --muted-foreground: 0.5 0.02 250;
+
+    --accent: 0.94 0.01 245;
+    --accent-foreground: 0.2 0.02 250;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    --border: 0.9 0.01 245;
+    --input: 0.9 0.01 245;
+    --ring: 0.71 0.18 46;
+
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.2 0.02 250;
+    --sidebar-primary: 0.71 0.18 46;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.94 0.01 245;
+    --sidebar-accent-foreground: 0.2 0.02 250;
+    --sidebar-border: 0.9 0.01 245;
+    --sidebar-ring: 0.71 0.18 46;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
